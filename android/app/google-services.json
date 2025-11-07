@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "200898303039",
+    "project_id": "updateinfo-6fff1",
+    "storage_bucket": "updateinfo-6fff1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:200898303039:android:349cdcb422f68d5d7ad48a",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_9"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1zfcCGoDtQo2LxQlnR_oNB3PfbuKTUsg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
